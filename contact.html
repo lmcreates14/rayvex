@@ -19,6 +19,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Tab title for the chatty page -->
   <title>Contact | Rayvex</title>
+  <!-- Tab icon and the preview card Discord shows when you paste the link. Change the address if yours differs -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Ray's Minecraft servers, plugins and videos.">
+  <meta name="theme-color" content="#d60000">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xRayvex">
+  <meta property="og:title" content="Contact | Rayvex">
+  <meta property="og:description" content="Ray's Minecraft servers, plugins and videos.">
+  <meta property="og:url" content="https://rayvex.com/contact.html">
+  <meta property="og:image" content="https://rayvex.com/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Pretty letters incoming -->
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <!-- Get dressed: style.css -->
@@ -29,7 +42,7 @@
   <div class="wrap">
     <!-- Menu, last stop -->
     <nav>
-      <a class="logo" href="index.html">xRayvex</a>
+      <a class="logo" href="index.html"><img src="favicon.png" alt="">xRayvex</a>
       <div>
         <a href="index.html">Home</a>
         <a href="projects.html">Projects</a>
@@ -37,14 +50,15 @@
         <a href="contact.html" class=here>Contact</a>
       </div>
     </nav>
+    <a class="back" href="index.html">← Back</a>
 
     <!-- Contact tiles: big targets, hard to miss even at 3 AM -->
     <section class="center">
       <h1>Reach out</h1>
       <p>Want to chat? Add me on Discord or check out my videos.</p>
       <div class="tiles">
-        <button class="tile copy" data-copy="lmcreates14"><span>💬</span><strong>Discord</strong><small>@lmcreates14</small></button>
-        <a class="tile" href="https://www.youtube.com/@RayvexMC" target="_blank" rel="noopener"><span>▶</span><strong>YouTube</strong><small>@RayvexMC</small></a>
+        <button class="tile copy" data-copy="lmcreates14"><span>💬</span><div><strong>Discord</strong><small>@lmcreates14</small></div></button>
+        <a class="tile" href="https://www.youtube.com/@RayvexMC" target="_blank" rel="noopener"><span>▶</span><div><strong>YouTube</strong><small>@RayvexMC</small></div></a>
       </div>
     </section>
 
@@ -52,6 +66,8 @@
     <footer>&copy; 2027 xRayvex. All rights reserved (ARR).<br>
     Not an official Minecraft website. Not approved by or associated with Mojang, Microsoft or Discord.</footer>
   </div>
+  <!-- Version badge, parked in the corner like it owns the place -->
+  <span class="ver">Alpha 1.0</span>
 </body>
 </html>
 <!-- Don't be shy, say hi -->

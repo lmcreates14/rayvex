@@ -19,6 +19,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Says Content. Is content. Very honest -->
   <title>Content | Rayvex</title>
+  <!-- Tab icon and the preview card Discord shows when you paste the link. Change the address if yours differs -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="description" content="Ray's Minecraft servers, plugins and videos.">
+  <meta name="theme-color" content="#d60000">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xRayvex">
+  <meta property="og:title" content="Content | Rayvex">
+  <meta property="og:description" content="Ray's Minecraft servers, plugins and videos.">
+  <meta property="og:url" content="https://rayvex.com/content.html">
+  <meta property="og:image" content="https://rayvex.com/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Fonts, delivered by the internet -->
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <!-- One stylesheet to rule all four pages -->
@@ -29,7 +42,7 @@
   <div class="wrap">
     <!-- The menu followed you here -->
     <nav>
-      <a class="logo" href="index.html">xRayvex</a>
+      <a class="logo" href="index.html"><img src="favicon.png" alt="">xRayvex</a>
       <div>
         <a href="index.html">Home</a>
         <a href="projects.html">Projects</a>
@@ -37,25 +50,27 @@
         <a href="contact.html">Contact</a>
       </div>
     </nav>
+    <a class="back" href="index.html">← Back</a>
 
     <!-- Channel banner. Put your channel picture next to this file as channel.png and it shows up by itself -->
     <section>
+      <img class="banner" src="banner.png" alt="xRayvex: builder, creator, adventurer">
       <div class="channel">
-        <div class="avatar">R</div>
+        <img class="avatar" src="channel.png" alt="xRayvex channel icon">
         <div>
-          <h1>@RayvexMC</h1>
-          <!-- Write your own description and subscriber number here -->
-          <p>Minecraft servers, plugins and the stuff I make.</p>
-          <p class="meta">[number] subscribers</p>
+          <h1>xRayvex</h1>
+          <p class="meta">@RayvexMC · 6 subscribers <span id="live" hidden>LIVE NOW</span></p>
+          <p>📌 Don't forget to subscribe, so you won't miss anything!</p>
         </div>
-        <a class="btn" href="https://www.youtube.com/@RayvexMC" target="_blank" rel="noopener">Visit channel</a>
+        <a class="btn" id="channel-link" href="https://www.youtube.com/@RayvexMC" target="_blank" rel="noopener">Subscribe</a>
       </div>
       <!-- Video boxes. To add a video, swap a box for YouTube's "Share, Embed" code -->
       <h2>Videos</h2>
       <div class="videos">
-        <div class="video"><span>▶</span>Video coming soon</div>
-        <div class="video"><span>▶</span>Video coming soon</div>
-        <div class="video"><span>▶</span>Video coming soon</div>
+        <div class="video"><span>▶</span>Empty for now</div>
+        <div class="video"><span>▶</span>Empty for now</div>
+        <div class="video"><span>▶</span>Empty for now</div>
+        <div class="video"><span>▶</span>Empty for now</div>
       </div>
     </section>
 
@@ -63,6 +78,8 @@
     <footer>&copy; 2027 xRayvex. All rights reserved (ARR).<br>
     Not an official Minecraft website. Not approved by or associated with Mojang, Microsoft or Discord.</footer>
   </div>
+  <!-- Version badge, parked in the corner like it owns the place -->
+  <span class="ver">Alpha 1.0</span>
 </body>
 </html>
 <!-- Popcorn not included -->
