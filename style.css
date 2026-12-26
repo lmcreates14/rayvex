@@ -1,0 +1,67 @@
+/*
+  ============================================================
+  THIS CODE WAS MADE AND IS OWNED BY xRayvex and falls under ARR license.
+  ============================================================
+  ARR = All Rights Reserved.
+
+  File: style.css (how every page looks)
+*/
+
+/* Colors saved in one place, so you only change them here */
+:root {
+  --orange: #ff9500; /* top left corner */
+  --red: #ff0000;    /* pure red. Not "kinda red". RED. */
+  --ink: #1c0700;    /* very dark brown */
+  --cream: #fff4e6;  /* white wearing a little sunscreen */
+}
+
+/* "*" means every element: removes the browser's default spacing */
+* { margin: 0; padding: 0; box-sizing: border-box; } /* Math is hard enough */
+
+body {
+  min-height: 100vh; /* at least as tall as the window */
+  /* Orange top left, red bottom right, mixing in the middle.
+     Orange and red signed a peace treaty: 50/50, no arguing. */
+  background: linear-gradient(to bottom right, var(--orange) 0%, var(--orange) 40%, var(--red) 60%, var(--red) 100%) fixed;
+  color: var(--ink);
+  font: 17px/1.6 Figtree, sans-serif; /* size, line height, font */
+}
+
+/* The middle column, so text doesn't stretch across a giant monitor */
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+/* Top menu: xRayvex left, links right */
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 20px 0; font-weight: 600; }
+nav div a { margin-right: 14px; }
+.logo { text-decoration: none; font-weight: 800; }
+.here { text-decoration-thickness: 3px; } /* "you are here" */
+
+/* Links copy the text color. Browser blue wasn't invited */
+a { color: inherit; }
+
+h1, h2, h3, .logo { font-family: "Bricolage Grotesque", sans-serif; line-height: 1.15; }
+h1 { font-size: clamp(2.6rem, 9vw, 5rem); margin-bottom: 18px; }
+h2 { color: var(--orange); margin-bottom: 16px; }
+p { margin-bottom: 8px; }
+header { padding: 70px 0; }
+header p { max-width: 34em; }
+
+/* The big numbers */
+.stats { display: flex; flex-wrap: wrap; gap: 48px; margin-top: 32px; }
+.stats b { display: block; font: 800 3rem "Bricolage Grotesque", sans-serif; }
+
+/* Dark boxes, so you can actually read stuff */
+section { background: var(--ink); color: var(--cream); border-radius: 18px; padding: 30px 24px; margin-bottom: 24px; }
+
+/* Project cards. Tetris, but polite */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.card { border: 2px solid #5a2410; border-radius: 12px; padding: 14px; }
+.card img { display: block; width: 100%; border-radius: 8px; margin-bottom: 10px; }
+
+/* Closed projects list */
+.group { margin: 18px 0 8px; }
+.list { padding-left: 20px; }
+
+footer { text-align: center; padding: 20px 0 30px; font-size: 0.85rem; font-weight: 600; }
+
+/* Deleting random lines to "see what happens" is how legends are born */
