@@ -1,0 +1,121 @@
+/*
+  ============================================================
+  THIS CODE WAS MADE AND IS OWNED BY xRayvex and falls under ARR license.
+  ============================================================
+  ARR = All Rights Reserved.
+
+  File: style-v07.css (how every page looks)
+*/
+
+/* Colors saved in one place */
+:root { --red: #d60000; --dark: #3b0000; --soft: #ffe1e1; } /* three colors. A balanced diet */
+
+/* Remove default spacing from everything */
+* { margin: 0; padding: 0; box-sizing: border-box; } /* the eviction notice for browser gaps */
+
+body {
+  background: #fff; color: var(--dark); font: 17px/1.7 Figtree, sans-serif;
+  min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden;
+}
+.wrap { width: 100%; flex: 1; display: flex; flex-direction: column; padding-top: 70px; }
+.wrap > header, .wrap > section { width: 100%; max-width: 980px; margin: 0 auto; padding: 40px 20px; }
+
+/* Top bar: stuck to the top, slightly see-through */
+nav { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 20px; background: rgba(255, 225, 225, .8); backdrop-filter: blur(8px); border-bottom: 3px solid var(--red); }
+.logo { font-size: 1.5rem; text-decoration: none; color: var(--red); }
+nav div { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Block buttons with a shine that runs across */
+nav div a { position: relative; overflow: hidden; background: var(--red); color: #fff; text-decoration: none; font-weight: 600; padding: 3px 14px; box-shadow: 0 4px 0 var(--dark); }
+nav div a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.5) 50%, transparent 65%); translate: -100%; transition: translate .5s; }
+nav div a:hover::after, nav div a:focus-visible::after { translate: 100%; }
+nav div a.here, nav div a:active { translate: 0 4px; box-shadow: none; background: var(--dark); }
+
+a { color: var(--red); }
+h1, h2, h3, .logo, .stats b { font-family: "Pixelify Sans", monospace; line-height: 1.15; }
+h1, h2 { color: var(--red); margin-bottom: 18px; }
+h1 { font-size: clamp(3rem, 11vw, 7rem); }
+h2 { font-size: 2.2rem; }
+p { margin-bottom: 8px; }
+
+/* Main page: big, centered, shiny */
+.wrap > header { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+header h1 { background: linear-gradient(110deg, var(--red) 40%, #ff9b9b 50%, var(--red) 60%) 100% 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 5s infinite; }
+header p { max-width: 34em; }
+@keyframes shine { 60%, 100% { background-position: 0 0; } } /* polishing, on repeat */
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 30px; }
+.stats div { min-width: 190px; padding: 14px 22px; background: #fff; border: 4px solid var(--red); box-shadow: 8px 8px 0 var(--dark); font-weight: 600; }
+.stats b { display: block; font-size: 3.4rem; color: var(--red); }
+
+/* Project boxes: all the same size, nobody is the favorite child */
+.center { text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.card { position: relative; display: flex; flex-direction: column; gap: 4px; background: #fff; border: 4px solid var(--red); padding: 14px; box-shadow: 7px 7px 0 var(--dark); transition: translate .2s; }
+.card:hover { translate: 0 -6px; }
+.pic { width: 100%; aspect-ratio: 1; object-fit: cover; display: grid; place-items: center; background: var(--soft); color: var(--red); font: 700 6rem "Pixelify Sans", monospace; margin-bottom: 8px; }
+.status { position: absolute; top: 22px; right: 22px; padding: 0 12px; color: #fff; font-weight: 600; border: 3px solid #fff; }
+.open { background: #137a36; }  /* lights on */
+.closed { background: var(--dark); } /* gone to bed */
+.meta { font-weight: 600; color: var(--red); }
+.btn { align-self: flex-start; margin-top: auto; background: var(--red); color: #fff; font-weight: 600; text-decoration: none; padding: 6px 18px; box-shadow: 0 4px 0 var(--dark); }
+
+/* YouTube banner and video boxes */
+.channel { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; border: 4px solid var(--red); background: var(--soft); padding: 22px; margin-bottom: 34px; }
+.channel h1 { font-size: 2.4rem; margin: 0; }
+.channel .btn { margin: 0 0 0 auto; align-self: center; }
+.avatar { width: 110px; height: 110px; display: grid; place-items: center; font: 700 4rem "Pixelify Sans", monospace; color: transparent; background: url(channel.png) center / cover, var(--red); text-shadow: 0 0 0 rgba(255,255,255,.9); }
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.video, .videos iframe { width: 100%; aspect-ratio: 16 / 9; border: 4px solid var(--red); }
+.video { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #fff; }
+.video span { font-size: 2.4rem; color: var(--red); }
+
+/* Contact tiles */
+.tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; margin-top: 34px; }
+.tile { width: 230px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 30px 10px; background: #fff; border: 4px solid var(--red); box-shadow: 7px 7px 0 var(--dark); color: var(--dark); font: inherit; text-decoration: none; cursor: pointer; transition: translate .2s, background .2s; }
+.tile:hover, .tile:focus-visible { translate: 0 -6px; background: var(--soft); }
+.tile span { font-size: 2.6rem; color: var(--red); }
+.tile strong { font-size: 1.25rem; }
+
+/* Background decorations, made by script.js */
+.deco { position: fixed; z-index: -1; pointer-events: none; opacity: .22; background: var(--red); animation: float 9s ease-in-out infinite alternate; }
+.pearl { border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ff8a8a, var(--red) 45%, var(--dark)); }
+@keyframes float { to { translate: 30px -50px; rotate: 45deg; } } /* lazy astronaut mode */
+
+footer { margin-top: auto; background: var(--dark); color: #fff; text-align: center; padding: 16px; font-size: .85rem; }
+
+/* People who dislike motion get a calm page */
+@media (prefers-reduced-motion: reduce) { .deco, header h1 { animation: none; } }
+
+/* Boxes like a tool shelf: picture left, words right */
+.grid, .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 24px; }
+.card, .tile { display: flex; flex-direction: row; align-items: flex-start; gap: 20px; width: 100%; padding: 24px; text-align: left; }
+.card .pic { width: 84px; height: 84px; flex: none; margin: 0; font-size: 3rem; border: 3px solid var(--red); }
+.card h3 { font-size: 1.5rem; }
+.status { position: static; display: inline-block; margin-right: 14px; }
+.go { font-weight: 600; }
+.tile span { flex: none; width: 84px; height: 84px; display: grid; place-items: center; background: var(--soft); border: 3px solid var(--red); }
+.tile strong, .tile small { display: block; }
+.tile div { align-self: center; }
+
+/* Extras borrowed from the Amber playbook */
+.logo img { width: 30px; height: 30px; vertical-align: -5px; margin-right: 8px; }
+.back { align-self: flex-start; margin: 14px 20px 0; padding: 3px 14px; border: 3px solid var(--red); background: #fff; font-weight: 600; text-decoration: none; } /* reverse gear */
+.ver { position: fixed; right: 10px; bottom: 8px; z-index: 6; padding: 1px 10px; background: #fff; border: 2px solid var(--red); font-size: .75rem; font-weight: 600; } /* alpha: brave but wobbly */
+.banner { width: 100%; display: block; border: 4px solid var(--red); margin-bottom: 18px; }
+.avatar { border-radius: 50%; object-fit: cover; background: none; }
+#live { background: var(--red); color: #fff; padding: 1px 10px; margin-left: 8px; }
+#live[hidden] { display: none; }
+.spark { position: fixed; width: 14px; height: 14px; background: var(--red); pointer-events: none; z-index: -1; opacity: 0; animation: twinkle 5s infinite; clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
+@keyframes twinkle { 75% { opacity: .8; rotate: 45deg; scale: 1.3; } } /* blink, but classy */
+.glow { position: fixed; z-index: -2; width: 55vmax; height: 55vmax; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(214,0,0,.18), transparent 65%); animation: float 14s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .spark, .glow { animation: none; } }
+
+/* Alpha 0.6 fixes: everything stays inside the lines, like a good colouring book */
+.logo { display: flex; align-items: center; gap: 8px; }
+.logo img { width: 30px; height: 30px; margin: 0; }
+.banner { max-width: 100%; height: auto; }
+.videos { grid-template-columns: repeat(2, 1fr); } /* two by two, nobody sits alone */
+@media (max-width: 600px) { .videos { grid-template-columns: 1fr; } }
+
+/* Logos: all the same size, no matter how tiny they arrived */
+.card .pic, .tile img { width: 84px; height: 84px; flex: none; object-fit: cover; border: 3px solid var(--red); } /* equal rights for icons */
