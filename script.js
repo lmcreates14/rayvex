@@ -1,0 +1,28 @@
+/*
+  THIS CODE WAS MADE AND IS OWNED BY xRayvex and falls under ARR license.
+  ARR = All Rights Reserved.
+  File: script.js (the moving bits)
+*/
+
+// Sprinkle blocks and pearls in the background. Confetti, but with discipline
+for (let i = 0; i < 14; i++) {
+  const d = document.createElement("i");
+  const size = 18 + Math.random() * 40;
+  d.className = i % 3 ? "deco" : "deco pearl";
+  d.style.cssText = `width:${size}px;height:${size}px;left:${Math.random() * 95}%;top:${Math.random() * 90}%;animation-delay:-${i}s`;
+  document.body.append(d);
+}
+
+// Count the big numbers up from zero, like a slot machine that always wins
+document.querySelectorAll(".stats b").forEach(el => {
+  const end = parseInt(el.textContent), extra = el.textContent.replace(/\d/g, "");
+  let n = 0;
+  const timer = setInterval(() => {
+    el.textContent = ++n + extra;
+    if (n >= end) clearInterval(timer);
+  }, 900 / end);
+});
+
+// Click the Discord name to copy it. Your Ctrl key can take the day off
+document.querySelectorAll(".copy").forEach(btn => btn.onclick = () =>
+  navigator.clipboard.writeText(btn.dataset.copy).then(() => btn.textContent = "Copied!"));
