@@ -25,4 +25,4 @@ document.querySelectorAll(".stats b").forEach(el => {
 
 // Click the Discord name to copy it. Your Ctrl key can take the day off
 document.querySelectorAll(".copy").forEach(btn => btn.onclick = () =>
-  navigator.clipboard.writeText(btn.dataset.copy).then(() => btn.textContent = "Copied!"));
+  navigator.clipboard.writeText(btn.dataset.copy).then(() => btn.querySelector("small").textContent = "Copied!"));

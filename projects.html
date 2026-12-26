@@ -38,42 +38,117 @@
       </div>
     </nav>
 
-    <!-- Open projects: the ones still breathing -->
+    <!-- One box per project. Every server gets its own room, no sharing -->
     <section>
-      <h1>Projects</h1>
-      <h2>Open now</h2>
-      <!-- To add a project, copy one whole card line -->
+      <h1 class="center">Projects</h1>
       <div class="grid">
-        <div class="card"><img src="amber.png" alt="Amber SMP logo"><h3><a href="https://ambersmp.eu">Amber SMP</a></h3><p><strong>Server, 2026</strong></p><p>ambersmp.eu</p></div>
-        <div class="card"><img src="rayland.png" alt="Rayland logo"><h3>Rayland</h3><p><strong>Server, 2025 – 2027+</strong></p><p>Still going.</p></div>
-        <div class="card"><img src="stasis.png" alt="Stasis Chambers Reborn logo"><h3>Stasis Chambers Reborn</h3><p><strong>Plugin, 2026 – 2027</strong></p><p>Still in progress.</p></div>
+      <article class="card">
+        <img class="pic" src="amber.png" alt="Amber SMP logo">
+        <span class="status open">Open</span>
+        <h3>Amber SMP</h3>
+        <p class="meta">Server, 2026</p>
+        <p>Gem SMP with its own world and story.</p>
+        <a class="btn" href="https://ambersmp.eu" target="_blank" rel="noopener">ambersmp.eu</a>
+      </article>
+      <article class="card">
+        <div class="pic">X</div>
+        <span class="status closed">Closed</span>
+        <h3>Xyvantis SMP</h3>
+        <p class="meta">Server, 2026</p>
+        <p>A friend's SMP.</p>
+      </article>
+      <article class="card">
+        <img class="pic" src="stasis.png" alt="Stasis Chambers Reborn logo">
+        <span class="status open">Open</span>
+        <h3>Stasis Chambers Reborn</h3>
+        <p class="meta">Plugin, 2026 – 2027</p>
+        <p>My plugin, still in progress.</p>
+      </article>
+      <article class="card">
+        <img class="pic" src="rayland.png" alt="Rayland logo">
+        <span class="status open">Open</span>
+        <h3>Rayland</h3>
+        <p class="meta">Server, 2025 – 2027+</p>
+        <p>Still going.</p>
+      </article>
+      <article class="card">
+        <div class="pic">K</div>
+        <span class="status closed">Closed</span>
+        <h3>Konval Season 4</h3>
+        <p class="meta">Server, June – July 2026</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">K</div>
+        <span class="status closed">Closed</span>
+        <h3>Konval Season 3</h3>
+        <p class="meta">Server, February – March 2026</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">K</div>
+        <span class="status closed">Closed</span>
+        <h3>Konval Season 2</h3>
+        <p class="meta">Server, 2025 – 2026</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">K</div>
+        <span class="status closed">Closed</span>
+        <h3>Konval Lifesteal</h3>
+        <p class="meta">Server, 2025</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">C</div>
+        <span class="status closed">Closed</span>
+        <h3>Czech-Masters</h3>
+        <p class="meta">Event server, 2025</p>
+        <p>A recreation of Czech-Events.</p>
+      </article>
+      <article class="card">
+        <div class="pic">C</div>
+        <span class="status closed">Closed</span>
+        <h3>Czech-Events</h3>
+        <p class="meta">Event server, 2024 – 2025</p>
+        <p>My first try at events, later taken over by someone else.</p>
+      </article>
+      <article class="card">
+        <div class="pic">T</div>
+        <span class="status closed">Closed</span>
+        <h3>TreQuis</h3>
+        <p class="meta">Minigames server, 2024</p>
+        <p>My perfect minigames server, with a community of 40.</p>
+      </article>
+      <article class="card">
+        <div class="pic">T</div>
+        <span class="status closed">Closed</span>
+        <h3>Trivialand</h3>
+        <p class="meta">Minigames server, 2023 – 2024</p>
+        <p>My first minigames server, on Aternos.</p>
+      </article>
+      <article class="card">
+        <div class="pic">L</div>
+        <span class="status closed">Closed</span>
+        <h3>Lateon SMP 3</h3>
+        <p class="meta">Server, 2023</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">L</div>
+        <span class="status closed">Closed</span>
+        <h3>Lateon SMP 2</h3>
+        <p class="meta">Server, 2023</p>
+        <p>Close friend server.</p>
+      </article>
+      <article class="card">
+        <div class="pic">L</div>
+        <span class="status closed">Closed</span>
+        <h3>Lateon SMP</h3>
+        <p class="meta">Server, 2022 – 2023</p>
+        <p>A recreation of the popular Czech server TrospySMP.</p>
+      </article>
       </div>
-    </section>
-
-    <!-- Closed projects: gone, but not deleted from our hearts -->
-    <section>
-      <h2>Closed</h2>
-      <h3 class="group">Friends' servers</h3>
-      <ul class="list">
-        <li><strong>Xyvantis SMP</strong> (2026): A friend's SMP.</li>
-        <li><strong>Konval Season 4</strong> (June – July 2026): Close friend server.</li>
-        <li><strong>Konval Season 3</strong> (February – March 2026): Close friend server.</li>
-        <li><strong>Konval Season 2</strong> (2025 – 2026): Close friend server.</li>
-        <li><strong>Konval Lifesteal</strong> (2025): Close friend server.</li>
-        <li><strong>Lateon SMP 3</strong> (2023): Close friend server.</li>
-        <li><strong>Lateon SMP 2</strong> (2023): Close friend server.</li>
-        <li><strong>Lateon SMP</strong> (2022 – 2023): A recreation of the popular Czech server TrospySMP.</li>
-      </ul>
-      <h3 class="group">Events</h3>
-      <ul class="list">
-        <li><strong>Czech-Masters</strong> (2025): A recreation of my earlier project, Czech-Events.</li>
-        <li><strong>Czech-Events</strong> (2024 – 2025): My first try at running events, later taken over by someone else.</li>
-      </ul>
-      <h3 class="group">Minigames</h3>
-      <ul class="list">
-        <li><strong>TreQuis</strong> (2024): My perfect minigames server, with a community of 40 people.</li>
-        <li><strong>Trivialand</strong> (2023 – 2024): My first try at a minigames server, on Aternos.</li>
-      </ul>
     </section>
 
     <!-- The legal bit. Lawyers love the bottom of pages -->
